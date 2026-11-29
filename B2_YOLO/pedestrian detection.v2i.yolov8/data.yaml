@@ -1,0 +1,13 @@
+train: train/images # 训练集：平时练手的图片
+val: valid/images   # 验证集：每周测验的图片
+test: test/images   # 测试集：期末考试卷的图片
+
+nc: 1               # 类别数量：1类
+names: ['pedestrian'] # 类别名称：行人
+
+roboflow:
+  workspace: 2379927364-qq-com
+  project: pedestrian-detection-fz0pz-mwoay
+  version: 2
+  license: CC BY 4.0
+  url: https://app.roboflow.com/2379927364-qq-com/pedestrian-detection-fz0pz-mwoay/2

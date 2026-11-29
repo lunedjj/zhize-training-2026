@@ -1,10 +1,37 @@
-#忽略虚拟环境
+# --- 忽略虚拟环境 ---
+yolo-env/
 .venv/
-#忽略 Python 缓存
-_pycache_
+env/
+venv/
+
+# --- 忽略 Python 缓存 ---
+__pycache__/
 *.py[cod]
-#忽略系统文件
+*$py.class
+
+# --- 忽略系统和编辑器文件 ---
 ._Store
 Thumbs.db
-#忽略敏感配置文件
+.DS_Store
+.vscode/
+.idea/
+
+# --- 忽略敏感配置文件 ---
 .env
+
+# --- 核心：忽略 YOLO 训练产生的大文件 ---
+# 忽略数据集（太大了，别人克隆你的仓库需要自己下载数据集）
+train/
+valid/
+test/
+*.zip
+*.cache
+
+# 忽略训练生成的一堆结果文件夹（保留你单独拎出来的 assets 即可）
+runs/
+
+# 忽略模型权重文件（除非你专门建了个 weights 文件夹要传最终版）
+# 注意：如果你一定要把 best.pt 传上去给别人用，这行就注释掉，但保证它小于 100MB
+*.pt
+*.pth
+*.onnx
