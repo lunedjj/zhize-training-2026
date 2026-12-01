@@ -1,9 +1,9 @@
-import cv2
+import cv2 #引入opencv视觉库
 
 # 1. 加载人脸分类器模型
-cascade_path = "haarcascade_frontalface_default.xml"
-face_cascade = cv2.CascadeClassifier(cascade_path)
-if face_cascade.empty():
+cascade_path = "haarcascade_frontalface_default.xml" #定义级联分类器模型文件的本地路径
+face_cascade = cv2.CascadeClassifier(cascade_path) #实例化级联分类器对象，并加载指定路径的人脸模型检测
+if face_cascade.empty(): # 防御性编程：检查分类器对象是否为空（即模型文件是否加载失败）
     print("模型加载失败，请检查路径！")
     exit()
 
